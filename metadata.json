@@ -1,0 +1,6 @@
+{
+  "name": "Cierre Taller",
+  "description": "Control de cierre diario para taller mecánico en CUP con cálculo de alquiler en USD vía El Toque, acumulados mensuales, historial exportable y respaldo local.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Cierre Taller</string>
+    <string name="nav_cierre">Cierre</string>
+    <string name="nav_acumulado">Acumulado</string>
+    <string name="nav_historial">Historial</string>
+    <string name="nav_ajustes">Ajustes</string>
+
+    <string name="estado_online">Online</string>
+    <string name="estado_offline">Offline</string>
+    <string name="estado_cache">Caché</string>
+
+    <string name="accion_calcular">Calcular</string>
+    <string name="accion_guardar_cierre">Guardar cierre</string>
+    <string name="accion_compartir_whatsapp">Compartir por WhatsApp</string>
+    <string name="accion_exportar_csv">Exportar CSV</string>
+    <string name="accion_probar_conexion">Probar conexión</string>
+    <string name="accion_restaurar_defecto">Restaurar valores por defecto</string>
+    <string name="accion_exportar_json">Exportar respaldo (JSON)</string>
+    <string name="accion_importar_json">Importar respaldo (JSON)</string>
+    <string name="accion_borrar_todo">Borrar todos los datos</string>
+
+    <string name="error_ingreso_vacio">Ingresa el total del día en CUP.</string>
+    <string name="error_ingreso_negativo">El ingreso no puede ser negativo.</string>
+    <string name="error_tasa_invalida">Configura una tasa USD válida mayor que 0.</string>
+    <string name="error_porcentajes_100">Los porcentajes deben sumar exactamente 100%.</string>
+</resources>
